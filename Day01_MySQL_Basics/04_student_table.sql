@@ -1,3 +1,13 @@
+/*
+--------------------------------------------------
+Course  : MySQL Practical
+Session : Day 01 - MySQL Basics
+Topic   : student table
+Purpose : Creates a database named college_db
+Author  : saniya mol b
+Date    : 03-12-2026
+--------------------------------------------------
+*/
 use college_db;
 show databases;
 create table studenta
