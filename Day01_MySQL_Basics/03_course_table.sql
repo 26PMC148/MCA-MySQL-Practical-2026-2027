@@ -10,8 +10,13 @@ Date    : 03-12-2026
 */
 
 use college_db;
-create table course
+create table coursee
 (
-course_id int primary key,
-course_name varchar(50)
+course_id int primary key auto_increment,
+course_name varchar(50),
+course_code varchar(20) unique not null,
+duration int check (duration > 0),
+fee decimal(10, 2) check (fee >= 0),
+status varchar(20) default 'Active'
+
 );

@@ -12,7 +12,7 @@ use college_db;
 show databases;
 create table studenta
 (
-student_id int primary key,
+student_id int primary key auto_increment,
 student_name varchar(50),
 email varchar(100),
 dateadm date,
