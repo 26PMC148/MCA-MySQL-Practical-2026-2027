@@ -20,3 +20,6 @@ fee decimal(10, 2) check (fee >= 0),
 status varchar(20) default 'Active'
 
 );
+use college_db;
+show tables;
+describe coursee;

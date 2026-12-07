@@ -22,6 +22,6 @@ age int check(age>=18),
 department_id int not null,
 foreign key(department_id)references department(department_id)
 );
-
+describe studenta;
 
 
